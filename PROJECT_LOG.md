@@ -1,6 +1,6 @@
 # Final Project Log
 
-Course work on this project starts here, on 11/17/2026. Each work session gets one row, committed and pushed the same day.
+Work on this project started at the beginning of the semester, before this log existed. Hours from before 11/17/2026 were added afterwards, estimated from my own records. From 11/17/2026 on, each work session gets one row, committed and pushed the same day.
 
 | Date | What | Hours |
 |------|------|------:|
