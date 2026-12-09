@@ -17,7 +17,7 @@ Demo video: coming soon.
 ### System
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph PC["User's PC"]
         MIC[Microphone] --> VAD[Speech detector]
         VAD --> APP[SpeedTalk app]
