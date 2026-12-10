@@ -100,8 +100,7 @@ What I learned from working this way: AI is fast at writing code and tests, but 
 
 ## Why this project is interesting to me
 
-<!-- TODO (owner): rewrite in your own words -->
-I talk much faster than I type, and the dictation tools I tried were either slow, expensive, or kept getting my name and my words wrong. I wanted one that is as fast as the paid apps, learns how I talk, and can also just do things on my computer when I ask. Building it also meant solving real product problems I had not dealt with before: speed, cost per user, accounts and payments.
+I use it a lot, and I find it much more efficient than typing. Being able to both dictate and give commands makes things a lot easier. A lot of the time I get kind of overwhelmed with things, and being able to just tell the computer to do them removes a lot of that fatigue.
 
 ## Failover, scaling, performance, authentication and concurrency
 
