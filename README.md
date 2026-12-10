@@ -11,7 +11,7 @@ SpeedTalk is a Windows dictation app: double-tap a key, talk, and clean, punctua
 
 ![SpeedTalk demo, sped up 6 times](docs/demo.gif)
 
-The GIF is sped up 6 times and has no sound. **[Watch the full 3-minute demo with sound](docs/demo.mp4)**: dictating an email (filler words removed, my name spelled right), then command mode opening YouTube to the latest video of a channel, drawing a circle in Desmos and writing an email draft. In the video I call the app Dictator, its newer name. My inbox and browser tabs are blurred for privacy.
+The GIF is sped up 6 times and has no sound. **[Download the full 3-minute demo with sound](https://github.com/RiceChips1000/speedtalk-final-project/raw/main/docs/demo.mp4)**: dictating an email (filler words removed, my name spelled right), then command mode opening YouTube to the latest video of a channel, drawing a circle in Desmos and writing an email draft. In the video I call the app Dictator, its newer name. My inbox and browser tabs are blurred for privacy.
 
 ## Diagrams
 
